@@ -1,11 +1,11 @@
 {
   "name": "Yuari",
   "updated": true,
-  "version": "1.2.1",
-  "updateDate": "12/01/2026 at 05:30 PM UTC",
+  "version": "1.2.2",
+  "updateDate": "12/08/2026 at 10:30 PM UTC",
   "Windows": {
     "exe": "https://work.ink/2NQ3/yuari-external-download"
   },
   "discord_invite": "https://discord.gg/gBYsZzrwfn",
-  "Changelog": "1.2.1\n[~] Updated latest version\n[+] Added decompiler back\n[+] Fixed getscriptbytecode\n[+] Fixed getscripthash\n[+] New explorer icons\n[+] Some ui improvements"
+  "Changelog": "1.2.2\n[~] Updated latest version"
 }
